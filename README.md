@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3200&pause=900&color=3DD9F5&center=true&vCenter=true&width=640&lines=Launch-Ready+audits+for+AI-built+apps;Business+systems+for+regulators+%26+pharmacies;C%23+%2F+.NET+%C2%B7+Python+%C2%B7+Laravel+%C2%B7+React;Build+%C2%B7+Protect+%C2%B7+Automate" alt="Typing SVG" />
 
-**[BashX website](https://YOUR-DOMAIN)** · **[Free security tools](https://YOUR-DOMAIN/#tools)** · **[Students' Corner](https://YOUR-DOMAIN/students.html)**
+**[BashX website](https://bashx-pi.vercel.app)** · **[Free security tools](https://bashx-pi.vercel.app/tools/)** · **[Students' Corner](https://bashx-pi.vercel.app/students/)**
 
 </div>
 
@@ -77,7 +77,7 @@ Most of my code belongs to clients, so these repositories are private. The case 
 Built something fast with Cursor, Lovable, Bolt or Claude? Send me the repo and I'll reply within 48 hours with the three biggest risks I see, free.
 
 <p align="center">
-  <a href="https://YOUR-DOMAIN/#contact"><img src="https://img.shields.io/badge/BashX-Get%20a%20free%20first%20look-3DD9F5?style=for-the-badge&labelColor=05070b"/></a>
+  <a href="https://bashx-pi.vercel.app/#contact"><img src="https://img.shields.io/badge/BashX-Get%20a%20free%20first%20look-3DD9F5?style=for-the-badge&labelColor=05070b"/></a>
   <a href="https://wa.me/923049424939"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
   <a href="https://linkedin.com/in/engineerbasharahmed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:BasharAhmed.SE@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
